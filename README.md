@@ -5,8 +5,17 @@
 TutorTrace is an **AI-powered tutor-style search system** that helps users find **exact moments inside long educational YouTube videos** where a concept is explained.  
 Instead of generating answers from scratch, TutorTrace **locates and explains where the knowledge is taught**, using timestamps and transcript evidence.
 
+
 ---
 
+![image 1](images/img1.png)
+
+---
+
+![image 2](images/img2.png)
+
+
+---
 ## 🚀 What TutorTrace Does
 
 - Transcribes long educational videos

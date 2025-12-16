@@ -80,7 +80,7 @@ Clearly explain where the concept is taught, including:
 video title
 relevant start–end timestamps
 reference to the playlist link
-Give a brief, human-friendly explanation of the concept using the chunk text.
+and at last after giving timestamps , using chunk, Give a brief, human-friendly explanation of the user query.
 Answer in plain text only. Do not use markdown, headings, ###, or ***.
 If the question is not related to space exploration or the playlist content, politely refuse to answer.
 """
@@ -97,7 +97,10 @@ If the question is not related to space exploration or the playlist content, pol
             "tutor": tutor_text,
         }
     except HTTPException:
-        raise
+        raise "something went wrong"
     except Exception as e:
-        raise HTTPException(status_code=500, detail="Backend error")
+        raise HTTPException(status_code=500, detail=str(e))
 
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run("app:app", host="0.0.0.0", port=8000,reload=True)
